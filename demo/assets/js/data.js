@@ -11,7 +11,7 @@ window.TP_DATA = {
     },
     shortName: "Truong Phat., JSC",
     slogan: {
-      vi: "Đắp xây bền vững, vững bước tương lai",
+      vi: "Together We Build A Bright Future",
       en: "Together We Build A Bright Future"
     },
     tagline: {

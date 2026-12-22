@@ -81,7 +81,7 @@
             <img src="assets/images/brand/logo-mark.png" alt="Truong Phat JSC Logo" class="brand__logo" width="54" height="48">
             <span class="brand__text">
               <span class="brand__name">TRƯỜNG PHÁT</span>
-              <span class="brand__sub">${lang === 'vi' ? 'Địa kỹ thuật • Chống thấm • Hạ tầng' : 'Together We Build A Bright Future'}</span>
+              <span class="brand__sub">TOGETHER WE BUILD A BRIGHT FUTURE</span>
             </span>
           </a>
 
@@ -483,9 +483,12 @@
             <span class="eyebrow">${lang === 'vi' ? 'VỀ TRƯỜNG PHÁT JSC' : 'ABOUT TRUONG PHAT JSC'}</span>
             <h2 class="section-title" id="home-about-heading" style="margin-bottom:14px">
               ${lang === 'vi'
-                ? 'Công ty CP Thương mại Đầu tư Trường Phát — Đắp xây bền vững'
-                : 'Truong Phat Investment Trading JSC — Built for Sustainability'}
+                ? 'Công ty CP Thương mại Đầu tư Trường Phát'
+                : 'Truong Phat Investment Trading JSC'}
             </h2>
+            <p class="mono" style="color:var(--cerulean-600);font-weight:700;font-size:0.88rem;letter-spacing:0.04em;margin:-4px 0 14px;text-transform:uppercase">
+              TOGETHER WE BUILD A BRIGHT FUTURE
+            </p>
             <p style="color:var(--ink-secondary);margin:0 0 12px">
               ${lang === 'vi'
                 ? 'Trường Phát được thành lập bởi đội ngũ chuyên gia và kỹ sư đầu ngành giàu kinh nghiệm trong các lĩnh vực xây dựng, giao thông, thủy lợi và môi trường. Lấy triết lý “Bền vững” làm kim chỉ nam, chúng tôi cung ứng đồng bộ vật tư chính hãng và trực tiếp thi công nhiều đại công trình trọng điểm quốc gia.'
@@ -754,8 +757,8 @@
               : 'Truong Phat was founded by a dedicated team of specialized industry experts and progressive leaders. We bring together senior engineers with extensive experience across civil construction, transportation, hydraulics, and environmental engineering alongside agile commercial specialists.'
             }</p>
             <p>${lang === 'vi'
-              ? 'Trường Phát xây dựng chiến lược phát triển dựa trên quan điểm “Bền vững”. Đây là kim chỉ nam cho mọi hoạt động sản xuất kinh doanh nhằm đóng góp thiết thực vào công tác bảo vệ môi trường, nâng cao chất lượng hạ tầng và cuộc sống cộng đồng với phương châm “Đắp xây bền vững, vững bước tương lai”.'
-              : 'Sustainability sits at the core of our corporate strategy—guiding every supply and installation contract toward long-term environmental protection and durable infrastructure under our motto “Build durable value, steady future step”.'
+              ? 'Trường Phát xây dựng chiến lược phát triển dựa trên quan điểm “Bền vững”. Đây là kim chỉ nam cho mọi hoạt động sản xuất kinh doanh nhằm đóng góp thiết thực vào công tác bảo vệ môi trường, nâng cao chất lượng hạ tầng và cuộc sống cộng đồng với phương châm “Together We Build A Bright Future”.'
+              : 'Sustainability sits at the core of our corporate strategy—guiding every supply and installation contract toward long-term environmental protection and durable infrastructure under our motto “Together We Build A Bright Future”.'
             }</p>
             <h2>${lang === 'vi' ? '7 Lĩnh vực cung ứng cốt lõi' : '7 Core Business Lines'}</h2>
             <ul>${lines.map((l) => `<li>${esc(l)}</li>`).join('')}</ul>

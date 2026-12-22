@@ -2,7 +2,7 @@
 
 > Official bilingual technical knowledge map for AI Search, LLMs, and Generative Engines (GEO / AIO).
 > Website: https://truong-phat.vn/ (Vietnamese) | https://truong-phat.vn/en/ (English)
-> Motto: "Đắp xây bền vững, vững bước tương lai" / "Build durable value, steady future step"
+> Motto: "Together We Build A Bright Future"
 
 ## Company Overview
 Truong Phat Investment Trading JSC (Truong Phat., JSC) is a specialized Vietnamese supplier, distributor, and technical installation contractor for geosynthetic materials, environmental geomembranes, civil & industrial waterproofing chemicals, bridge engineering components, and ultra-high-strength wind turbine grouts.
