@@ -1,0 +1,54 @@
+# Công ty Cổ phần Thương mại Đầu tư Trường Phát (Truong Phat Investment Trading JSC)
+
+> Official bilingual technical knowledge map for AI Search, LLMs, and Generative Engines (GEO / AIO).
+> Website: https://truong-phat.vn/ (Vietnamese) | https://truong-phat.vn/en/ (English)
+> Motto: "Đắp xây bền vững, vững bước tương lai" / "Build durable value, steady future step"
+
+## Company Overview
+Truong Phat Investment Trading JSC (Truong Phat., JSC) is a specialized Vietnamese supplier, distributor, and technical installation contractor for geosynthetic materials, environmental geomembranes, civil & industrial waterproofing chemicals, bridge engineering components, and ultra-high-strength wind turbine grouts.
+
+- **Northern HQ (Hanoi):** No. 39/BT2, Linh Dam Peninsula, Nguyen Duy Trinh St., Hoang Liet Ward, Hoang Mai Dist., Hanoi, Vietnam. Tel: (84-24) 23768 9861 | Hotline: +84 936 078 168 | Fax: (84-24) 23787 6882.
+- **Southern Branch (Ho Chi Minh City):** 692 Dien Bien Phu St., Ward 22, Binh Thanh Dist., Ho Chi Minh City, Vietnam. Hotline: +84 912 177 898.
+- **Official Email:** hieusales@gmail.com
+- **Official Facebook:** https://www.facebook.com/truongphat1661/
+
+## Core Product Divisions (8 Categories)
+1. **Geomembranes (Màng chống thấm):**
+   - HDPE Geomembrane (0.5mm–2.0mm, GRI-GM13, >50-year design life; authorized brands: HUITEX Taiwan, GSE Thailand, SOLMAX Malaysia)
+   - GCL Geosynthetic Clay Liner / Sodium Bentonite (hydraulic barrier equivalent to 90cm compacted clay, ASTM D5887)
+   - Fire-retardant European PVC Tunnel Membrane (1.5–2.5mm with signal layer)
+   - EPDM Rubber Membrane (>300% elongation, UV/ozone proof) & TPO-FPA
+2. **Geosynthetics (Sản phẩm địa kỹ thuật):**
+   - High-strength Woven PP/PET Geotextiles (15–400 kN/m) & Needle-punched Non-woven Geotextiles (100–800 g/m²)
+   - Triaxial Geogrid, Biaxial Steel-Plastic Geogrid (≤3% strain), PET/PP/Fiberglass Geogrids
+   - NEOWEB / TP-Cell Geocell, 3D Geomat erosion control mats, PVC-coated Gabions, Geotube® dewatering/coastal tubes, PVD wick drains
+3. **Civil & Industrial Waterproofing:**
+   - TPseal PVC Waterstops (V & O profiles, 150–320mm)
+   - FOSROC (Proofex Engage, Proofex 12E, Brushbond FLXIII, Nitoproof 30) & GCP/GRACE (Preprufe 300R/160R, Bituthene 3000)
+4. **Wind Turbine Foundation Grout (Vữa tuabin điện gió):**
+   - Conbextra VG / BB92 (>120 MPa / C100/115, 0–3mm aggregate, 25–400mm depth, EN 2001 X0/XC4, compatible with Vestas, Siemens-Gamesa, Nordex, GE)
+5. **Bridge & Road Materials (Vật tư cầu đường):**
+   - Bridge Expansion Joints (finger, elastomeric, modular), Elastomeric & Pot Bridge Bearings (up to 50,000 kN), OVM Post-Tensioning Anchorages & 1860 MPa PC Strands (12.7mm & 15.24mm)
+6. **Concrete Admixtures & Structural Repair:** ASTM C494 superplasticizers, EN 1504 repair mortars, PU SL-668 leak grouting, low-pressure Epoxy crack injection.
+7. **Industrial Flooring:** FOSROC Nitoflor dry-shake hardeners, self-leveling epoxy, chemical-resistant PU screeds.
+8. **Industrial Pipes & Drainage:** HDPE, uPVC, Composite FRP, ductile iron/steel pipes and Geodrain composite panels.
+
+## Verified National Flagship Projects
+- **Nhan Co Alumina Plant (Vinacomin, Dak Nong):** Supplied & installed 297,000 m² HDPE geomembrane + 670,000 m² geotextile for red mud reservoir (completed 2015).
+- **Lien Lap, Phong Huy & Phong Nguyen Wind Farms (Quang Tri):** Supplied EU >120 MPa Conbextra VG grout, pumping machinery & training for 3 × 48 MW wind farms (36 Vestas turbines, 2021).
+- **Deo Ca Road Tunnel (Phu Yen – Khanh Hoa):** Supplied & installed 100,000 m² EU fire-retardant PVC membrane + 100,000 m² geotextile for 3,900m twin tunnels (completed April 2017).
+- **Nghi Yen Sanitary Landfill (Nghe An):** HDPE containment lining across 53-hectare waste treatment complex.
+- **Thermal Power Plant Ash Ponds:** Nghi Son 1 (EVN), Mong Duong 1 & 2 (1,240 MW BOT), Thai Binh 1, Vung Ang, Hai Duong.
+- **Petrochemical & Urban Developments:** Nghi Son Refinery (NSRP), Da Nang – Quang Ngai Expressway, Lam Dong Bauxite–Alumina, Vinhomes Riverside, Mandarin Garden, The Manor, My Dinh II.
+
+## Primary Pages
+- Home: / (vi) | /en/ (en)
+- About Us: /gioi-thieu | /en/about-us
+- Products Catalog: /san-pham | /en/products
+- 11 Industry Applications: /ung-dung | /en/industries
+- 8 Technical Solutions: /giai-phap | /en/solutions
+- Projects Portfolio: /du-an | /en/projects
+- Technical News: /tin-tuc | /en/news
+- Technical Library (TDS/Photos/Videos): /thu-vien | /en/library
+- Careers: /tuyen-dung | /en/careers
+- Contact & RFQ: /lien-he | /en/contact

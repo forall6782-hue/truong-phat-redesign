@@ -1,0 +1,29 @@
+# robots.txt — Truong Phat Investment Trading JSC (truong-phat.vn)
+# Configured for Technical SEO, AEO, AIO & GEO (AI Search Visibility)
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /*?s=
+Disallow: /*?sort=
+
+# Explicitly welcome Search & AI Citation Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+# Sitemaps & GEO Knowledge Map
+Sitemap: https://truong-phat.vn/sitemap.xml
+# LLMs.txt: https://truong-phat.vn/llms.txt

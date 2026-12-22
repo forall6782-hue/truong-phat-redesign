@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://truong-phat.vn/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://truong-phat.vn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://truong-phat.vn/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://truong-phat.vn/"/>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://truong-phat.vn/gioi-thieu</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://truong-phat.vn/gioi-thieu"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://truong-phat.vn/en/about-us"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://truong-phat.vn/san-pham</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://truong-phat.vn/san-pham"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://truong-phat.vn/en/products"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://truong-phat.vn/ung-dung</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://truong-phat.vn/ung-dung"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://truong-phat.vn/en/industries"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://truong-phat.vn/giai-phap</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://truong-phat.vn/giai-phap"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://truong-phat.vn/en/solutions"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://truong-phat.vn/du-an</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://truong-phat.vn/du-an"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://truong-phat.vn/en/projects"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://truong-phat.vn/tin-tuc</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://truong-phat.vn/tin-tuc"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://truong-phat.vn/en/news"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://truong-phat.vn/thu-vien</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://truong-phat.vn/thu-vien"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://truong-phat.vn/en/library"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://truong-phat.vn/tuyen-dung</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://truong-phat.vn/tuyen-dung"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://truong-phat.vn/en/careers"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://truong-phat.vn/lien-he</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://truong-phat.vn/lien-he"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://truong-phat.vn/en/contact"/>
+    <priority>0.8</priority>
+  </url>
+</urlset>
